@@ -128,6 +128,29 @@ nav a:not(.btn){display:none}
 .teaser h3{font-size:22px;margin:0 0 10px}
 .teaser p{color:var(--muted);margin:0 0 20px}
 @media (max-width:860px){.teaser{grid-template-columns:1fr}.teaser figure{max-width:280px}}
+
+/* RD fusion redesign 2026-12-26 */
+:root{--orange:#ff7a1a;--glow:#22d3ee}
+header{background:rgba(8,20,43,.96);border-bottom:2px solid var(--orange)}
+header .brand,header nav a{color:#fff}
+.hero{background:radial-gradient(900px 420px at 85% 10%,rgba(34,211,238,.35),transparent 60%),radial-gradient(700px 380px at 10% 90%,rgba(255,122,26,.28),transparent 55%),linear-gradient(135deg,#06122b,#0b2a5b 55%,#073b5c)}
+.hero h1{font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:-.03em}
+.hero h1 em{color:var(--glow);font-style:normal}
+.hero figure{border:3px solid var(--glow);box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 6px rgba(34,211,238,.12);transform:rotate(1deg)}
+.btn{background:linear-gradient(90deg,var(--orange),#ff9a3d);box-shadow:0 10px 24px rgba(255,122,26,.35)}
+.btn.alt{background:rgba(255,255,255,.08)}
+.svc,.gallery figure{border-radius:18px;transition:transform .2s,box-shadow .2s}
+.svc:hover,.gallery figure:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(11,42,91,.18)}
+h2{font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em}
+.fusion-band{background:linear-gradient(135deg,#06122b,#0b2a5b);color:#fff}
+.fusion-band .lead{color:#cfe0f7}
+.fusion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fusion-grid figure{margin:0;border-radius:18px;overflow:hidden;border:2px solid rgba(34,211,238,.55);background:#0f1f3d}
+.fusion-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fusion-grid figcaption{padding:14px 16px;font-weight:700}
+.fusion-grid figcaption span{display:block;color:#9fd8f2;font-weight:500;font-size:14px}
+.badge{display:inline-block;background:rgba(34,211,238,.16);border:1px solid var(--glow);color:#a5f3fc;border-radius:999px;padding:6px 14px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+@media(max-width:860px){.fusion-grid{grid-template-columns:1fr}.hero figure{transform:none}}
 </style>
 </head>
 <body>
